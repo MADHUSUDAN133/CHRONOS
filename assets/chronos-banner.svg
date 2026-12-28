@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+<title id="title">CHRONOS — Read the change. Trace the why.</title>
+<desc id="desc">A temporal commit trail and connected evidence graph surround the CHRONOS hourglass mark.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071316"/><stop offset=".55" stop-color="#101b1e"/><stop offset="1" stop-color="#171d1c"/></linearGradient>
+  <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#53d6c3"/><stop offset=".55" stop-color="#a9df9c"/><stop offset="1" stop-color="#f3bb68"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#246b64" stop-opacity=".32"/><stop offset="1" stop-color="#071316" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d5eee7" stroke-opacity=".045" stroke-width="1"/></pattern>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1400" height="460" rx="28" fill="url(#bg)"/>
+<rect width="1400" height="460" rx="28" fill="url(#grid)"/>
+<ellipse cx="700" cy="215" rx="470" ry="265" fill="url(#halo)"/>
+<path d="M0 370C260 300 340 430 600 365S1050 300 1400 375" fill="none" stroke="#b0e8d8" stroke-opacity=".08" stroke-width="1"/>
+<path d="M0 390C255 320 370 450 620 385S1080 330 1400 398" fill="none" stroke="#b0e8d8" stroke-opacity=".05" stroke-width="1"/>
+
+<g font-family="Arial,Helvetica,sans-serif" fill="#b9cbc7">
+  <text x="82" y="68" font-size="13" letter-spacing="3" fill="#69cdbb">CHRONOS / TEMPORAL SOFTWARE INTELLIGENCE</text>
+  <text x="84" y="145" font-size="11" letter-spacing="2" fill="#79908b">COMMIT LINEAGE</text>
+  <text x="1085" y="145" font-size="11" letter-spacing="2" fill="#79908b">EVIDENCE GRAPH</text>
+</g>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M92 235H388M143 235V195H216M263 235V283H338" stroke="#42645e" stroke-width="2"/>
+  <path d="M92 235H388" stroke="url(#signal)" stroke-opacity=".72" stroke-width="2"/>
+  <path d="M143 195H216M263 283H338" stroke="#729c8b" stroke-opacity=".8" stroke-width="1.5"/>
+  <path d="M1015 230L1074 194 1132 228 1194 177 1270 221M1074 194L1091 278 1164 312 1234 272 1270 221M1132 228L1164 312" stroke="#65847a" stroke-opacity=".78" stroke-width="1.5"/>
+</g>
+<g filter="url(#glow)">
+  <circle cx="92" cy="235" r="5" fill="#f3bb68"/><circle cx="143" cy="235" r="7" fill="#53d6c3"/>
+  <circle cx="216" cy="195" r="5" fill="#a9df9c"/><circle cx="263" cy="235" r="7" fill="#53d6c3"/>
+  <circle cx="338" cy="283" r="5" fill="#f3bb68"/><circle cx="388" cy="235" r="5" fill="#a9df9c"/>
+  <circle cx="1015" cy="230" r="6" fill="#53d6c3"/><circle cx="1074" cy="194" r="5" fill="#a9df9c"/>
+  <circle cx="1132" cy="228" r="7" fill="#f3bb68"/><circle cx="1194" cy="177" r="5" fill="#53d6c3"/>
+  <circle cx="1270" cy="221" r="7" fill="#a9df9c"/><circle cx="1091" cy="278" r="5" fill="#f3bb68"/>
+  <circle cx="1164" cy="312" r="6" fill="#53d6c3"/><circle cx="1234" cy="272" r="5" fill="#f3bb68"/>
+</g>
+
+<g transform="translate(700 166)" fill="none" stroke="url(#signal)" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+  <path d="M-24-36H24C24-14 15-7 0 0 15 7 24 14 24 36H-24C-24 14-15 7 0 0-15-7-24-14-24-36Z" stroke-width="3"/>
+  <path d="M-13-24H13M-13 24H13" stroke-width="2" opacity=".8"/>
+  <circle cx="0" cy="0" r="4" fill="#f3bb68" stroke="none"/>
+</g>
+
+<g text-anchor="middle" font-family="Arial,Helvetica,sans-serif">
+  <text x="700" y="274" fill="#eef7f3" font-size="58" font-weight="700" letter-spacing="8">CHRONOS</text>
+  <text x="700" y="310" fill="#b9cbc7" font-size="15" letter-spacing="3">SOFTWARE HISTORY, MADE INVESTIGABLE</text>
+  <text x="700" y="387" fill="#69cdbb" font-size="13" letter-spacing="2">READ THE CHANGE  /  TRACE THE WHY  /  TEST THE WHAT-IF</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.5" fill="#728a84">
+  <text x="92" y="263">INTRODUCED</text><text x="216" y="178">DECISION</text><text x="338" y="310">FIX</text>
+  <text x="1015" y="254">CODE</text><text x="1180" y="342">TESTS</text><text x="1260" y="249">EVIDENCE</text>
+</g>
+</svg>
