@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/chronos-banner.svg" alt="CHRONOS — Temporal Software Intelligence" width="100%"/>
+<img src="assets/chronos-banner%20copy.svg" alt="CHRONOS — Temporal Software Intelligence" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Understand+the+Past.;Reconstruct+Engineering+Decisions.;Experiment+with+the+Future." alt="Animated CHRONOS tagline"/>
 
