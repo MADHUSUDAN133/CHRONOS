@@ -32,150 +32,55 @@ CHRONOS separates deterministic repository archaeology and isolated experimentat
 
 > ### Programming Languages
 
-<table align="center">
-  <tr>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=py&theme=dark" width="46" height="46" alt="Python"/><br/>
-      <sub><b>Python</b></sub>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="46" height="46" alt="TypeScript"/><br/>
-      <sub><b>TypeScript</b></sub>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="46" height="46" alt="JavaScript"/><br/>
-      <sub><b>JavaScript</b></sub>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=md&theme=dark" width="46" height="46" alt="Markdown"/><br/>
-      <sub><b>Markdown</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,md&theme=dark" height="64" alt="Python, TypeScript, JavaScript, Markdown"/>
+</div>
 
 > ### Frontend
 
-<table align="center">
-  <tr>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="46" height="46" alt="Next.js"/><br/>
-      <sub><b>Next.js 15</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="46" height="46" alt="React"/><br/>
-      <sub><b>React 19</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="46" height="46" alt="Tailwind CSS"/><br/>
-      <sub><b>Tailwind CSS</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=html&theme=dark" width="46" height="46" alt="HTML5"/><br/>
-      <sub><b>HTML5</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=css&theme=dark" width="46" height="46" alt="CSS3"/><br/>
-      <sub><b>CSS3</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="assets/icons/reactflow.svg" width="46" height="46" alt="React Flow"/><br/>
-      <sub><b>React Flow</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="assets/icons/recharts.svg" width="46" height="46" alt="Recharts"/><br/>
-      <sub><b>Recharts</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css&theme=dark" height="64" alt="Next.js, React, Tailwind CSS, HTML5, CSS3"/>
+  &nbsp;
+  <img src="assets/icons/reactflow.svg" width="64" height="64" alt="React Flow"/>
+  &nbsp;
+  <img src="assets/icons/recharts.svg" width="64" height="64" alt="Recharts"/>
+</div>
 
 > ### Backend & AI
 
-<table align="center">
-  <tr>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="46" height="46" alt="FastAPI"/><br/>
-      <sub><b>FastAPI</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/langgraph.svg" width="46" height="46" alt="LangGraph"/><br/>
-      <sub><b>LangGraph</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/pydantic.svg" width="46" height="46" alt="Pydantic"/><br/>
-      <sub><b>Pydantic v2</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/gemini.svg" width="46" height="46" alt="Gemini API"/><br/>
-      <sub><b>Gemini API</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/openai.svg" width="46" height="46" alt="OpenAI API"/><br/>
-      <sub><b>OpenAI API</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/ollama.svg" width="46" height="46" alt="Ollama"/><br/>
-      <sub><b>Ollama</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="64" alt="FastAPI"/>
+  &nbsp;
+  <img src="assets/icons/langgraph.svg" width="64" height="64" alt="LangGraph"/>
+  &nbsp;
+  <img src="assets/icons/pydantic.svg" width="64" height="64" alt="Pydantic"/>
+  &nbsp;
+  <img src="assets/icons/gemini.svg" width="64" height="64" alt="Gemini API"/>
+  &nbsp;
+  <img src="assets/icons/openai.svg" width="64" height="64" alt="OpenAI API"/>
+  &nbsp;
+  <img src="assets/icons/ollama.svg" width="64" height="64" alt="Ollama"/>
+</div>
 
 > ### Database & Retrieval
 
-<table align="center">
-  <tr>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="46" height="46" alt="PostgreSQL"/><br/>
-      <sub><b>PostgreSQL</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/neo4j.svg" width="46" height="46" alt="Neo4j"/><br/>
-      <sub><b>Neo4j</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/qdrant.svg" width="46" height="46" alt="Qdrant"/><br/>
-      <sub><b>Qdrant</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/sqlalchemy.svg" width="46" height="46" alt="SQLAlchemy"/><br/>
-      <sub><b>SQLAlchemy</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="assets/icons/alembic.svg" width="46" height="46" alt="Alembic"/><br/>
-      <sub><b>Alembic</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="46" height="46" alt="SQLite"/><br/>
-      <sub><b>SQLite</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" height="64" alt="PostgreSQL, SQLite"/>
+  &nbsp;
+  <img src="assets/icons/neo4j.svg" width="64" height="64" alt="Neo4j"/>
+  &nbsp;
+  <img src="assets/icons/qdrant.svg" width="64" height="64" alt="Qdrant"/>
+  &nbsp;
+  <img src="assets/icons/sqlalchemy.svg" width="64" height="64" alt="SQLAlchemy"/>
+  &nbsp;
+  <img src="assets/icons/alembic.svg" width="64" height="64" alt="Alembic"/>
+</div>
 
 > ### DevOps & Tools
 
-<table align="center">
-  <tr>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="46" height="46" alt="Docker"/><br/>
-      <sub><b>Docker</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="46" height="46" alt="Git"/><br/>
-      <sub><b>Git / GitPython</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=github&theme=dark" width="46" height="46" alt="GitHub"/><br/>
-      <sub><b>GitHub API</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=pytest&theme=dark" width="46" height="46" alt="Pytest"/><br/>
-      <sub><b>Pytest</b></sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="46" height="46" alt="VS Code"/><br/>
-      <sub><b>VS Code</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,pytest,vscode&theme=dark" height="64" alt="Docker, Git, GitHub, Pytest, VS Code"/>
+</div>
 
 ---
 
