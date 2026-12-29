@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="430" viewBox="0 0 1400 430" role="img" aria-labelledby="title desc">
+<title id="title">Inside CHRONOS</title>
+<desc id="desc">A black-and-white table showing the four stages: reconstruct, connect, experiment, and verify.</desc>
+<rect width="1400" height="430" fill="#fff"/>
+<rect width="1400" height="88" fill="#050505"/>
+<text x="64" y="42" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="3">INSIDE CHRONOS</text>
+<text x="64" y="66" fill="#cfcfcf" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5">A REPOSITORY TIMELINE, CONNECTED TO EVIDENCE AND TESTABLE CHANGE</text>
+<text x="1336" y="54" text-anchor="end" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2">01 — 04</text>
+
+<path d="M350 88V342M700 88V342M1050 88V342" stroke="#111" stroke-width="1"/>
+<path d="M0 342H1400" stroke="#111" stroke-width="1"/>
+
+<g fill="none" stroke="#050505" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="84" cy="148" r="24"/><path d="M84 132v17l12 8M68 118l-8 9M100 118l8 9"/>
+  <circle cx="407" cy="148" r="5" fill="#050505"/><circle cx="447" cy="128" r="5" fill="#050505"/><circle cx="447" cy="168" r="5" fill="#050505"/><path d="m412 146 30-16m-30 20 30 16"/>
+  <path d="M774 124h36v8l-13 16v20l14 11v5h-38v-5l14-11v-20l-13-16zM783 161h18"/>
+  <path d="M1124 124l24 9v20c0 19-12 30-24 36-12-6-24-17-24-36v-20zM1113 151l8 8 15-17"/>
+</g>
+
+<g font-family="Arial,Helvetica,sans-serif" fill="#050505">
+  <text x="64" y="207" font-size="11" letter-spacing="2" fill="#555">01 / RECONSTRUCT</text>
+  <text x="64" y="239" font-size="20" font-weight="700">Read the history.</text>
+  <text x="64" y="268" font-size="13">Commits, diffs, symbols, tests,</text><text x="64" y="288" font-size="13">dependencies, and documentation.</text>
+
+  <text x="414" y="207" font-size="11" letter-spacing="2" fill="#555">02 / CONNECT</text>
+  <text x="414" y="239" font-size="20" font-weight="700">Map the why.</text>
+  <text x="414" y="268" font-size="13">Relate code to decisions, bugs,</text><text x="414" y="288" font-size="13">tests, and supporting evidence.</text>
+
+  <text x="764" y="207" font-size="11" letter-spacing="2" fill="#555">03 / EXPERIMENT</text>
+  <text x="764" y="239" font-size="20" font-weight="700">Test a what-if.</text>
+  <text x="764" y="268" font-size="13">Plan approved changes in isolated</text><text x="764" y="288" font-size="13">worktrees and inspect the impact.</text>
+
+  <text x="1114" y="207" font-size="11" letter-spacing="2" fill="#555">04 / VERIFY</text>
+  <text x="1114" y="239" font-size="20" font-weight="700">Show the evidence.</text>
+  <text x="1114" y="268" font-size="13">Check claims against source and</text><text x="1114" y="288" font-size="13">report results with uncertainty.</text>
+</g>
+
+<rect y="343" width="1400" height="87" fill="#050505"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#fff" text-anchor="middle">
+  <text x="168" y="393">GIT HISTORY</text><text x="521" y="393">EVIDENCE GRAPH</text><text x="875" y="393">CONTROLLED EXPERIMENT</text><text x="1230" y="393">VERIFIED REPORT</text>
+</g>
+<g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M276 388h28m-7-7 7 7-7 7M629 388h28m-7-7 7 7-7 7M983 388h28m-7-7 7 7-7 7"/>
+</g>
+</svg>

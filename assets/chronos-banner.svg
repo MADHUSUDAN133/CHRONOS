@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
 <title id="title">CHRONOS — Read the change. Trace the why.</title>
-<desc id="desc">A temporal commit trail and connected evidence graph surround the CHRONOS hourglass mark.</desc>
+<desc id="desc">A detailed software-history dashboard shows commit lineage, a connected evidence graph, and the four CHRONOS workflow stages.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071316"/><stop offset=".55" stop-color="#101b1e"/><stop offset="1" stop-color="#171d1c"/></linearGradient>
   <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#53d6c3"/><stop offset=".55" stop-color="#a9df9c"/><stop offset="1" stop-color="#f3bb68"/></linearGradient>
@@ -8,8 +8,8 @@
   <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d5eee7" stroke-opacity=".045" stroke-width="1"/></pattern>
   <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1400" height="460" rx="28" fill="url(#bg)"/>
-<rect width="1400" height="460" rx="28" fill="url(#grid)"/>
+<rect width="1400" height="560" rx="28" fill="url(#bg)"/>
+<rect width="1400" height="560" rx="28" fill="url(#grid)"/>
 <ellipse cx="700" cy="215" rx="470" ry="265" fill="url(#halo)"/>
 <path d="M0 370C260 300 340 430 600 365S1050 300 1400 375" fill="none" stroke="#b0e8d8" stroke-opacity=".08" stroke-width="1"/>
 <path d="M0 390C255 320 370 450 620 385S1080 330 1400 398" fill="none" stroke="#b0e8d8" stroke-opacity=".05" stroke-width="1"/>
@@ -50,5 +50,25 @@
 <g font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.5" fill="#728a84">
   <text x="92" y="263">INTRODUCED</text><text x="216" y="178">DECISION</text><text x="338" y="310">FIX</text>
   <text x="1015" y="254">CODE</text><text x="1180" y="342">TESTS</text><text x="1260" y="249">EVIDENCE</text>
+</g>
+
+<g font-family="Arial,Helvetica,sans-serif">
+  <rect x="90" y="430" width="286" height="88" rx="10" fill="#0a1517" stroke="#3e655d"/>
+  <rect x="392" y="430" width="286" height="88" rx="10" fill="#0a1517" stroke="#3e655d"/>
+  <rect x="694" y="430" width="286" height="88" rx="10" fill="#0a1517" stroke="#3e655d"/>
+  <rect x="996" y="430" width="314" height="88" rx="10" fill="#0a1517" stroke="#3e655d"/>
+  <path d="M376 474h13m-5-5 5 5-5 5M678 474h13m-5-5 5 5-5 5M980 474h13m-5-5 5 5-5 5" fill="none" stroke="#a9df9c" stroke-width="1.5"/>
+  <g fill="#69cdbb" font-size="10" letter-spacing="1.6">
+    <text x="112" y="454">01 / RECONSTRUCT</text><text x="414" y="454">02 / CONNECT</text>
+    <text x="716" y="454">03 / EXPERIMENT</text><text x="1018" y="454">04 / VERIFY</text>
+  </g>
+  <g fill="#e6f0ec" font-size="12">
+    <text x="112" y="481">Commits · diffs · symbols</text><text x="414" y="481">Decisions · bugs · tests</text>
+    <text x="716" y="481">Approval · isolated changes</text><text x="1018" y="481">Source checks · observed results</text>
+  </g>
+  <g fill="#7f9690" font-size="10" letter-spacing="1">
+    <text x="112" y="501">REPOSITORY HISTORY</text><text x="414" y="501">TEMPORAL KNOWLEDGE GRAPH</text>
+    <text x="716" y="501">COUNTERFACTUAL LAB</text><text x="1018" y="501">EVIDENCE-LINKED REPORT</text>
+  </g>
 </g>
 </svg>
