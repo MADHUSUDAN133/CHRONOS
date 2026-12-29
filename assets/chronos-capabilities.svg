@@ -1,45 +1,231 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="430" viewBox="0 0 1400 430" role="img" aria-labelledby="title desc">
-<title id="title">Inside CHRONOS</title>
-<desc id="desc">A black-and-white table showing the four stages: reconstruct, connect, experiment, and verify.</desc>
-<rect width="1400" height="430" fill="#fff"/>
-<rect width="1400" height="88" fill="#050505"/>
-<text x="64" y="42" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="3">INSIDE CHRONOS</text>
-<text x="64" y="66" fill="#cfcfcf" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5">A REPOSITORY TIMELINE, CONNECTED TO EVIDENCE AND TESTABLE CHANGE</text>
-<text x="1336" y="54" text-anchor="end" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2">01 — 04</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="580" viewBox="0 0 1400 580" role="img" aria-labelledby="title desc">
+  <title id="title">Inside CHRONOS — Platform Capabilities</title>
+  <desc id="desc">Visual four-stage overview of CHRONOS showing Reconstruct, Connect, Experiment, and Verify with embedded mini schematics and companion intelligence modules.</desc>
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#0E0E15"/>
+      <stop offset="100%" stop-color="#0A1014"/>
+    </linearGradient>
+    <linearGradient id="cbrand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="ccard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17171E"/>
+      <stop offset="100%" stop-color="#101015"/>
+    </linearGradient>
+    <radialGradient id="cglow1" cx="18%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cglow2" cx="82%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cgrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#F4F4F5" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <filter id="cg" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cc">
+      <rect width="1400" height="580" rx="26"/>
+    </clipPath>
+  </defs>
 
-<path d="M350 88V342M700 88V342M1050 88V342" stroke="#111" stroke-width="1"/>
-<path d="M0 342H1400" stroke="#111" stroke-width="1"/>
+  <g clip-path="url(#cc)">
+    <rect width="1400" height="580" fill="url(#cbg)"/>
+    <rect width="1400" height="580" fill="url(#cgrid)"/>
+    <rect width="1400" height="580" fill="url(#cglow1)"/>
+    <rect width="1400" height="580" fill="url(#cglow2)"/>
+    <rect x="0" y="0" width="1400" height="3.5" fill="url(#cbrand)"/>
+    <rect x="1" y="1" width="1398" height="578" rx="25" fill="none" stroke="#27272A" stroke-width="2"/>
 
-<g fill="none" stroke="#050505" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="84" cy="148" r="24"/><path d="M84 132v17l12 8M68 118l-8 9M100 118l8 9"/>
-  <circle cx="407" cy="148" r="5" fill="#050505"/><circle cx="447" cy="128" r="5" fill="#050505"/><circle cx="447" cy="168" r="5" fill="#050505"/><path d="m412 146 30-16m-30 20 30 16"/>
-  <path d="M774 124h36v8l-13 16v20l14 11v5h-38v-5l14-11v-20l-13-16zM783 161h18"/>
-  <path d="M1124 124l24 9v20c0 19-12 30-24 36-12-6-24-17-24-36v-20zM1113 151l8 8 15-17"/>
-</g>
+    <!-- Header -->
+    <g transform="translate(56,42)">
+      <text x="0" y="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2" fill="#38BDF8">INSIDE CHRONOS · ARCHITECTURE</text>
+      <text x="0" y="54" font-family="'Times New Roman',Times,Georgia,serif" font-size="38" font-weight="700" fill="#F4F4F5">From repository history to verified decisions.</text>
+      <text x="1288" y="34" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#71717A">STAGES 01 — 04</text>
+    </g>
 
-<g font-family="Arial,Helvetica,sans-serif" fill="#050505">
-  <text x="64" y="207" font-size="11" letter-spacing="2" fill="#555">01 / RECONSTRUCT</text>
-  <text x="64" y="239" font-size="20" font-weight="700">Read the history.</text>
-  <text x="64" y="268" font-size="13">Commits, diffs, symbols, tests,</text><text x="64" y="288" font-size="13">dependencies, and documentation.</text>
+    <!-- =========================================================== -->
+    <!-- 4 VISUAL STAGE COLUMNS                                      -->
+    <!-- =========================================================== -->
+    <!-- Stage 01: RECONSTRUCT -->
+    <g transform="translate(56,126)">
+      <rect width="302" height="318" rx="16" fill="url(#ccard)" stroke="#27272A"/>
+      <rect width="302" height="3" rx="1.5" fill="#38BDF8"/>
+      <g transform="translate(26,34)">
+        <circle cx="18" cy="18" r="18" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <circle cx="18" cy="18" r="8" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+        <path d="M18 13v5l3.5 2.5" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+      <text x="76" y="47" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#38BDF8">01 / RECONSTRUCT</text>
+      <text x="76" y="66" font-family="'Times New Roman',Times,Georgia,serif" font-size="22" font-weight="700" fill="#F4F4F5">Read the history.</text>
+      <text x="26" y="106" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">Extracts commits, diffs, AST symbols,</text>
+      <text x="26" y="126" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">imports, docs &amp; tests with secrets filtered.</text>
 
-  <text x="414" y="207" font-size="11" letter-spacing="2" fill="#555">02 / CONNECT</text>
-  <text x="414" y="239" font-size="20" font-weight="700">Map the why.</text>
-  <text x="414" y="268" font-size="13">Relate code to decisions, bugs,</text><text x="414" y="288" font-size="13">tests, and supporting evidence.</text>
+      <!-- Embedded commit mini-UI -->
+      <g transform="translate(24,152)">
+        <rect width="254" height="122" rx="10" fill="#09090B" stroke="#27272A"/>
+        <line x1="22" y1="22" x2="22" y2="100" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.65"/>
+        <circle cx="22" cy="24" r="4.5" fill="#09090B" stroke="#38BDF8" stroke-width="2"/>
+        <circle cx="22" cy="58" r="4.5" fill="#09090B" stroke="#8B5CF6" stroke-width="2"/>
+        <circle cx="22" cy="92" r="4.5" fill="#09090B" stroke="#EF4444" stroke-width="2"/>
+        <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5">
+          <text x="36" y="27" fill="#E4E4E7">a19f02b · init service</text>
+          <text x="238" y="27" text-anchor="end" fill="#22C55E">+142</text>
+          <text x="36" y="61" fill="#C4B5FD">4e81cd1 · retry_payment</text>
+          <text x="238" y="61" text-anchor="end" fill="#22C55E">+64</text>
+          <text x="36" y="95" fill="#FCA5A5">9c32fa0 · fix ledger #42</text>
+          <text x="238" y="95" text-anchor="end" fill="#EF4444">-18</text>
+        </g>
+      </g>
+      <text x="26" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#71717A">GITPYTHON · AST · GITHUB REST</text>
+    </g>
 
-  <text x="764" y="207" font-size="11" letter-spacing="2" fill="#555">03 / EXPERIMENT</text>
-  <text x="764" y="239" font-size="20" font-weight="700">Test a what-if.</text>
-  <text x="764" y="268" font-size="13">Plan approved changes in isolated</text><text x="764" y="288" font-size="13">worktrees and inspect the impact.</text>
+    <!-- Connector -->
+    <path d="M362 285h18m-6-6 6 6-6 6" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <text x="1114" y="207" font-size="11" letter-spacing="2" fill="#555">04 / VERIFY</text>
-  <text x="1114" y="239" font-size="20" font-weight="700">Show the evidence.</text>
-  <text x="1114" y="268" font-size="13">Check claims against source and</text><text x="1114" y="288" font-size="13">report results with uncertainty.</text>
-</g>
+    <!-- Stage 02: CONNECT -->
+    <g transform="translate(384,126)">
+      <rect width="302" height="318" rx="16" fill="url(#ccard)" stroke="#27272A"/>
+      <rect width="302" height="3" rx="1.5" fill="#8B5CF6"/>
+      <g transform="translate(26,34)">
+        <circle cx="18" cy="18" r="18" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.48"/>
+        <line x1="12" y1="18" x2="24" y2="12" stroke="#8B5CF6" stroke-width="1.6"/>
+        <line x1="12" y1="18" x2="24" y2="24" stroke="#8B5CF6" stroke-width="1.6"/>
+        <circle cx="12" cy="18" r="2.8" fill="#8B5CF6"/>
+        <circle cx="24" cy="12" r="2.6" fill="#38BDF8"/>
+        <circle cx="24" cy="24" r="2.6" fill="#22C55E"/>
+      </g>
+      <text x="76" y="47" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#8B5CF6">02 / CONNECT</text>
+      <text x="76" y="66" font-family="'Times New Roman',Times,Georgia,serif" font-size="22" font-weight="700" fill="#F4F4F5">Map the why.</text>
+      <text x="26" y="106" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">Builds a temporal graph tying code</text>
+      <text x="26" y="126" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">to decisions, bugs, tests &amp; provenance.</text>
 
-<rect y="343" width="1400" height="87" fill="#050505"/>
-<g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#fff" text-anchor="middle">
-  <text x="168" y="393">GIT HISTORY</text><text x="521" y="393">EVIDENCE GRAPH</text><text x="875" y="393">CONTROLLED EXPERIMENT</text><text x="1230" y="393">VERIFIED REPORT</text>
-</g>
-<g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M276 388h28m-7-7 7 7-7 7M629 388h28m-7-7 7 7-7 7M983 388h28m-7-7 7 7-7 7"/>
-</g>
+      <!-- Embedded graph mini-UI -->
+      <g transform="translate(24,152)">
+        <rect width="254" height="122" rx="10" fill="#09090B" stroke="#27272A"/>
+        <line x1="56" y1="58" x2="128" y2="34" stroke="#8B5CF6" stroke-width="1.6"/>
+        <line x1="128" y1="34" x2="198" y2="54" stroke="#38BDF8" stroke-width="1.6"/>
+        <line x1="128" y1="34" x2="104" y2="88" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <line x1="104" y1="88" x2="192" y2="90" stroke="#22C55E" stroke-width="1.6"/>
+        <g filter="url(#cg)">
+          <circle cx="56" cy="58" r="7" fill="#09090B" stroke="#38BDF8" stroke-width="2"/>
+          <circle cx="128" cy="34" r="8" fill="#09090B" stroke="#8B5CF6" stroke-width="2.2"/>
+          <circle cx="198" cy="54" r="7" fill="#09090B" stroke="#EF4444" stroke-width="2"/>
+          <circle cx="104" cy="88" r="7" fill="#09090B" stroke="#F59E0B" stroke-width="2"/>
+          <circle cx="192" cy="90" r="7" fill="#09090B" stroke="#22C55E" stroke-width="2"/>
+        </g>
+        <g text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#A1A1AA">
+          <text x="56" y="77">Commit</text>
+          <text x="128" y="20">Decision</text>
+          <text x="198" y="73">Bug</text>
+          <text x="104" y="109">Invariant</text>
+          <text x="192" y="109">Test</text>
+        </g>
+      </g>
+      <text x="26" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#71717A">NEO4J · QDRANT · 14 NODE TYPES</text>
+    </g>
+
+    <!-- Connector -->
+    <path d="M690 285h18m-6-6 6 6-6 6" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Stage 03: EXPERIMENT -->
+    <g transform="translate(712,126)">
+      <rect width="302" height="318" rx="16" fill="url(#ccard)" stroke="#27272A"/>
+      <rect width="302" height="3" rx="1.5" fill="#F59E0B"/>
+      <g transform="translate(26,34)">
+        <circle cx="18" cy="18" r="18" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.45"/>
+        <path d="M13 10h10M15 10v6l-5 8a1.5 1.5 0 0 0 1.3 2.2h13.4A1.5 1.5 0 0 0 26 24l-5-8v-6" fill="none" stroke="#F59E0B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="76" y="47" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#F59E0B">03 / EXPERIMENT</text>
+      <text x="76" y="66" font-family="'Times New Roman',Times,Georgia,serif" font-size="22" font-weight="700" fill="#F4F4F5">Test a what-if.</text>
+      <text x="26" y="106" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">Applies approved edits in disposable</text>
+      <text x="26" y="126" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">copies with strict sandbox isolation.</text>
+
+      <!-- Embedded diff mini-UI -->
+      <g transform="translate(24,152)">
+        <rect width="254" height="122" rx="10" fill="#09090B" stroke="#27272A"/>
+        <rect x="8" y="12" width="238" height="22" rx="4" fill="#EF4444" fill-opacity="0.14"/>
+        <rect x="8" y="38" width="238" height="22" rx="4" fill="#EF4444" fill-opacity="0.10"/>
+        <rect x="8" y="64" width="238" height="22" rx="4" fill="#22C55E" fill-opacity="0.14"/>
+        <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5">
+          <text x="16" y="27" fill="#FCA5A5">- tx = retry_payment(fn)</text>
+          <text x="16" y="53" fill="#FCA5A5">- sleep(backoff * 2**n)</text>
+          <text x="16" y="79" fill="#86EFAC">+ raise Counterfactual()</text>
+          <text x="16" y="106" fill="#F59E0B">HTTP 409 gate · --network none</text>
+        </g>
+      </g>
+      <text x="26" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#71717A">COUNTERFACTUAL LAB · DOCKER</text>
+    </g>
+
+    <!-- Connector -->
+    <path d="M1018 285h18m-6-6 6 6-6 6" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Stage 04: VERIFY -->
+    <g transform="translate(1040,126)">
+      <rect width="304" height="318" rx="16" fill="url(#ccard)" stroke="#27272A"/>
+      <rect width="304" height="3" rx="1.5" fill="#22C55E"/>
+      <g transform="translate(26,34)">
+        <circle cx="18" cy="18" r="18" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.45"/>
+        <path d="M18 9l8 3.5v6c0 5.5-3.4 9-8 10.5-4.6-1.5-8-5-8-10.5v-6L18 9z" fill="none" stroke="#22C55E" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M14.5 18.5l2.5 2.5 4.5-5" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="76" y="47" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#22C55E">04 / VERIFY</text>
+      <text x="76" y="66" font-family="'Times New Roman',Times,Georgia,serif" font-size="22" font-weight="700" fill="#F4F4F5">Show the proof.</text>
+      <text x="26" y="106" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">Audits SHAs, HEAD AST symbols &amp;</text>
+      <text x="26" y="126" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" fill="#A1A1AA">downgrades unsupported claims.</text>
+
+      <!-- Embedded audit checklist mini-UI -->
+      <g transform="translate(24,152)">
+        <rect width="256" height="122" rx="10" fill="#09090B" stroke="#27272A"/>
+        <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5">
+          <circle cx="22" cy="26" r="5" fill="#22C55E" fill-opacity="0.2" stroke="#22C55E"/>
+          <text x="36" y="29" fill="#E4E4E7">Commit SHA exists</text>
+          <text x="240" y="29" text-anchor="end" fill="#22C55E">PASS</text>
+
+          <circle cx="22" cy="54" r="5" fill="#22C55E" fill-opacity="0.2" stroke="#22C55E"/>
+          <text x="36" y="57" fill="#E4E4E7">HEAD files verified</text>
+          <text x="240" y="57" text-anchor="end" fill="#22C55E">PASS</text>
+
+          <circle cx="22" cy="82" r="5" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B"/>
+          <text x="36" y="85" fill="#E4E4E7">Inferred rationale</text>
+          <text x="240" y="85" text-anchor="end" fill="#F59E0B">DOWN</text>
+
+          <line x1="16" y1="98" x2="240" y2="98" stroke="#27272A"/>
+          <text x="16" y="113" fill="#38BDF8">Export: Markdown · ReportLab PDF</text>
+        </g>
+      </g>
+      <text x="26" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#71717A">ADVERSARIAL VERIFIER · AUDIT</text>
+    </g>
+
+    <!-- =========================================================== -->
+    <!-- BOTTOM COMPANION MODULES RIBBON                             -->
+    <!-- =========================================================== -->
+    <g transform="translate(56,472)">
+      <rect width="1288" height="72" rx="14" fill="#111114" stroke="#27272A"/>
+      <text x="26" y="27" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.8" fill="#71717A">COMPANION INTELLIGENCE MODULES</text>
+      <g font-family="'Times New Roman',Times,Georgia,serif" font-size="16" font-weight="700" fill="#F4F4F5">
+        <circle cx="32" cy="50" r="4" fill="#F59E0B"/>
+        <text x="44" y="55">Decision Health Scoring</text>
+        <text x="228" y="55" font-family="ui-monospace,monospace" font-size="10.5" font-weight="400" fill="#71717A">(no age penalty)</text>
+
+        <circle cx="364" cy="50" r="4" fill="#38BDF8"/>
+        <text x="376" y="55">Hidden Invariant Discovery</text>
+        <text x="580" y="55" font-family="ui-monospace,monospace" font-size="10.5" font-weight="400" fill="#71717A">(+ counterexamples)</text>
+
+        <circle cx="728" cy="50" r="4" fill="#8B5CF6"/>
+        <text x="740" y="55">Future Change-Risk Index</text>
+        <text x="936" y="55" font-family="ui-monospace,monospace" font-size="10.5" font-weight="400" fill="#71717A">(fan-in + churn)</text>
+
+        <circle cx="1076" cy="50" r="4" fill="#22C55E"/>
+        <text x="1088" y="55">Audit Logs &amp; Reports</text>
+      </g>
+    </g>
+  </g>
 </svg>
