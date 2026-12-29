@@ -6,7 +6,7 @@
 
 CHRONOS turns repository history into an evidence-linked map of how software evolved, then helps teams investigate changes in controlled experiments.
 
-[Explore](#inside-chronos) · [Architecture](#architecture) · [Tech Stack](#tech-stack) · [Run locally](#run-locally) · [Trust model](#evidence-first)
+[Explore](#inside-chronos) · [Architecture](#architecture) · [Tech Stack](#languages--tools) · [Breakdown](#codebase-breakdown) · [Run locally](#run-locally)
 
 </div>
 
@@ -28,58 +28,162 @@ CHRONOS separates deterministic repository archaeology and isolated experimentat
 
 ---
 
-## Tech Stack
+## Languages & Tools
 
-<table>
+> ### Programming Languages
+
+<table align="center">
   <tr>
-    <td width="220"><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=py,ts,js,md&theme=dark" alt="Python, TypeScript, JavaScript, Markdown" height="44"/>
+    <td align="center" width="105">
+      <img src="https://skillicons.dev/icons?i=py&theme=dark" width="46" height="46" alt="Python"/><br/>
+      <sub><b>Python</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css&theme=dark" alt="Next.js, React, Tailwind CSS, HTML5, CSS3" height="44"/>
-      <img src="assets/icons/reactflow.svg" alt="React Flow" height="44"/>
-      <img src="assets/icons/recharts.svg" alt="Recharts" height="44"/>
+    <td align="center" width="105">
+      <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="46" height="46" alt="TypeScript"/><br/>
+      <sub><b>TypeScript</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Backend &amp; AI</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" height="44"/>
-      <img src="assets/icons/langgraph.svg" alt="LangGraph" height="44"/>
-      <img src="assets/icons/pydantic.svg" alt="Pydantic" height="44"/>
-      <img src="assets/icons/gemini.svg" alt="Gemini API" height="44"/>
-      <img src="assets/icons/openai.svg" alt="OpenAI API" height="44"/>
-      <img src="assets/icons/ollama.svg" alt="Ollama" height="44"/>
+    <td align="center" width="105">
+      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="46" height="46" alt="JavaScript"/><br/>
+      <sub><b>JavaScript</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Databases &amp; Search</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" alt="PostgreSQL, SQLite" height="44"/>
-      <img src="assets/icons/neo4j.svg" alt="Neo4j" height="44"/>
-      <img src="assets/icons/qdrant.svg" alt="Qdrant" height="44"/>
-      <img src="assets/icons/sqlalchemy.svg" alt="SQLAlchemy" height="44"/>
-      <img src="assets/icons/alembic.svg" alt="Alembic" height="44"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>DevOps &amp; Testing</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,git,github,pytest&theme=dark" alt="Docker, Git, GitHub, Pytest" height="44"/>
+    <td align="center" width="105">
+      <img src="https://skillicons.dev/icons?i=md&theme=dark" width="46" height="46" alt="Markdown"/><br/>
+      <sub><b>Markdown</b></sub>
     </td>
   </tr>
 </table>
 
-| Layer | Technologies | Role in CHRONOS |
-|---|---|---|
-| **UI & Graphs** | Next.js 15 · React 19 · TypeScript · Tailwind CSS · React Flow · Recharts | Marketing site, 13-module workspace, interactive knowledge graph, split code diffs |
-| **API & Agents** | FastAPI · Pydantic v2 · LangGraph · Gemini / OpenAI / Ollama (optional) | Versioned `/api/v1` REST API, 8-agent orchestration, deterministic fallback mode |
-| **Data & Search** | PostgreSQL 16 · SQLAlchemy 2.x · Alembic · Neo4j 5 · Qdrant · SQLite | 20-table system of record, temporal knowledge graph, semantic evidence retrieval |
-| **Analysis & Ops** | GitPython · GitHub REST API · ReportLab · Docker Compose · Pytest | Repo archaeology, isolated counterfactual sandboxes, PDF/Markdown reports, tests |
+> ### Frontend
+
+<table align="center">
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="46" height="46" alt="Next.js"/><br/>
+      <sub><b>Next.js 15</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="46" height="46" alt="React"/><br/>
+      <sub><b>React 19</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="46" height="46" alt="Tailwind CSS"/><br/>
+      <sub><b>Tailwind CSS</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=html&theme=dark" width="46" height="46" alt="HTML5"/><br/>
+      <sub><b>HTML5</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=css&theme=dark" width="46" height="46" alt="CSS3"/><br/>
+      <sub><b>CSS3</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="assets/icons/reactflow.svg" width="46" height="46" alt="React Flow"/><br/>
+      <sub><b>React Flow</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="assets/icons/recharts.svg" width="46" height="46" alt="Recharts"/><br/>
+      <sub><b>Recharts</b></sub>
+    </td>
+  </tr>
+</table>
+
+> ### Backend & AI
+
+<table align="center">
+  <tr>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="46" height="46" alt="FastAPI"/><br/>
+      <sub><b>FastAPI</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/langgraph.svg" width="46" height="46" alt="LangGraph"/><br/>
+      <sub><b>LangGraph</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/pydantic.svg" width="46" height="46" alt="Pydantic"/><br/>
+      <sub><b>Pydantic v2</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/gemini.svg" width="46" height="46" alt="Gemini API"/><br/>
+      <sub><b>Gemini API</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/openai.svg" width="46" height="46" alt="OpenAI API"/><br/>
+      <sub><b>OpenAI API</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/ollama.svg" width="46" height="46" alt="Ollama"/><br/>
+      <sub><b>Ollama</b></sub>
+    </td>
+  </tr>
+</table>
+
+> ### Database & Retrieval
+
+<table align="center">
+  <tr>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="46" height="46" alt="PostgreSQL"/><br/>
+      <sub><b>PostgreSQL</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/neo4j.svg" width="46" height="46" alt="Neo4j"/><br/>
+      <sub><b>Neo4j</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/qdrant.svg" width="46" height="46" alt="Qdrant"/><br/>
+      <sub><b>Qdrant</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/sqlalchemy.svg" width="46" height="46" alt="SQLAlchemy"/><br/>
+      <sub><b>SQLAlchemy</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="assets/icons/alembic.svg" width="46" height="46" alt="Alembic"/><br/>
+      <sub><b>Alembic</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="46" height="46" alt="SQLite"/><br/>
+      <sub><b>SQLite</b></sub>
+    </td>
+  </tr>
+</table>
+
+> ### DevOps & Tools
+
+<table align="center">
+  <tr>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="46" height="46" alt="Docker"/><br/>
+      <sub><b>Docker</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="46" height="46" alt="Git"/><br/>
+      <sub><b>Git / GitPython</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" width="46" height="46" alt="GitHub"/><br/>
+      <sub><b>GitHub API</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=pytest&theme=dark" width="46" height="46" alt="Pytest"/><br/>
+      <sub><b>Pytest</b></sub>
+    </td>
+    <td align="center" width="108">
+      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="46" height="46" alt="VS Code"/><br/>
+      <sub><b>VS Code</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Codebase Breakdown
+
+<img src="assets/chronos-tech-usage.svg" alt="CHRONOS Codebase Language Percentage Breakdown" width="100%"/>
+
+<sub><i>Measured directly from repository source files (650.6 KB total; excludes <code>node_modules/</code>, <code>.next/</code>, <code>.git/</code>, <code>data/</code>, and lockfiles).</i></sub>
 
 ---
 
