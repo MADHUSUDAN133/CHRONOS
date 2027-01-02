@@ -3,6 +3,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import pytest
 from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -143,3 +144,55 @@ def test_api_end_to_end():
         nf = client.get("/api/repositories/does-not-exist")
         assert nf.status_code == 404
         assert nf.json()["error"]["code"] == "HTTP_404"
+
+
+def test_github_url_validation_rejects_invalid_urls():
+    with pytest.raises(ValueError):
+        validate_github_url("https://example.com/not-github/repo")
+    with pytest.raises(ValueError):
+        validate_github_url("file:///etc/passwd")
+    with pytest.raises(ValueError):
+        validate_github_url("http://localhost:8000/internal")
+
+
+def test_validation_and_not_found_envelopes():
+    with TestClient(app) as client:
+        # 422 validation envelope when required JSON fields are missing
+        bad_payload = client.post("/api/memory/query", json={})
+        assert bad_payload.status_code == 422
+        err = bad_payload.json()["error"]
+        assert err["code"] == "VALIDATION_ERROR"
+        assert err["request_id"]
+
+        # 404 envelopes across core resources
+        for path in (
+            "/api/experiments/exp_missing",
+            "/api/reports/rep_missing/download",
+            "/api/jobs/job_missing",
+        ):
+            res = client.get(path)
+            assert res.status_code == 404
+            assert res.json()["error"]["code"] == "HTTP_404"
+
+        # Invalid invariant review state returns 400
+        bad_review = client.patch("/api/invariants/inv_missing/review?review_state=invalid_state")
+        assert bad_review.status_code == 400
+        assert bad_review.json()["error"]["code"] == "HTTP_400"
+
+
+def test_readiness_and_settings_security_fields():
+    with TestClient(app) as client:
+        ready = client.get("/api/health/ready")
+        assert ready.status_code == 200
+        checks = ready.json()["checks"]
+        assert checks["database"]["ok"] is True
+        assert "graph" in checks
+        assert "vector" in checks
+        assert isinstance(checks["docker_sandbox"], bool)
+
+        status = client.get("/api/settings/status")
+        assert status.status_code == 200
+        security = status.json()["security"]
+        assert isinstance(security["require_approval"], bool)
+        assert isinstance(security["network_disabled"], bool)
+        assert security["timeout_seconds"] > 0
